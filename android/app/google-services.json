@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185251073588",
+    "project_id": "flip-26d7d",
+    "storage_bucket": "flip-26d7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185251073588:android:31600d651af8219c59c461",
+        "android_client_info": {
+          "package_name": "com.example.flipkart_co"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK8sjifWwLgiCUxhvTRFwMF-3fGLgYRik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
